@@ -9,28 +9,28 @@
   {
     "id": "skin-express",
     "name": "Express facial",
-    "price": "KSh 2,500",
+    "price": "KSh 4,200",
     "category": "skin",
     "duration": "30 min"
   },
   {
     "id": "skin-3",
     "name": "Hydrating facial",
-    "price": "KSh 4,500",
+    "price": "KSh 11,500",
     "category": "skin",
     "duration": null
   },
   {
     "id": "skin-brightening",
     "name": "Brightening facial",
-    "price": "KSh 5,500",
+    "price": "KSh 8,000",
     "category": "skin",
     "duration": null
   },
   {
     "id": "skin-4",
     "name": "Advanced hydration facial",
-    "price": "KSh 7,000",
+    "price": "KSh 18,000",
     "category": "skin",
     "duration": null
   },
@@ -203,6 +203,34 @@
     "duration": null
   },
   {
+    "id": "nails-jelly-pedicure",
+    "name": "Jelly pedicure",
+    "price": "KSh 3,000",
+    "category": "nails",
+    "duration": null
+  },
+  {
+    "id": "nails-gel-tips",
+    "name": "Gel tips",
+    "price": "KSh 2,500",
+    "category": "nails",
+    "duration": null
+  },
+  {
+    "id": "nails-gel-x",
+    "name": "Gel-X extensions",
+    "price": "KSh 2,500",
+    "category": "nails",
+    "duration": null
+  },
+  {
+    "id": "nails-acrylic-overlay",
+    "name": "Acrylic overlay",
+    "price": "KSh 2,500",
+    "category": "nails",
+    "duration": null
+  },
+  {
     "id": "nails-18",
     "name": "Acrylic full set",
     "price": "From KSh 4,000",
@@ -217,9 +245,16 @@
     "duration": null
   },
   {
+    "id": "nails-gum-gel-overlay",
+    "name": "Gum gel overlay",
+    "price": "KSh 2,000",
+    "category": "nails",
+    "duration": null
+  },
+  {
     "id": "nails-gum-gel",
     "name": "Gum gel extensions – full set",
-    "price": "KSh 5,000",
+    "price": "KSh 15,000",
     "category": "nails",
     "duration": null
   },
@@ -247,42 +282,91 @@
   {
     "id": "brows-23",
     "name": "Classic lash extensions",
-    "price": "KSh 3,500",
+    "price": "KSh 2,500",
     "category": "brows",
     "duration": null
   },
   {
     "id": "brows-24",
     "name": "Hybrid lash extensions",
-    "price": "KSh 4,500",
+    "price": "KSh 3,500",
     "category": "brows",
     "duration": null
   },
   {
     "id": "brows-25",
     "name": "Volume lash extensions",
-    "price": "KSh 5,500",
+    "price": "KSh 4,500",
+    "category": "brows",
+    "duration": null
+  },
+  {
+    "id": "brows-wispy",
+    "name": "Wispy lash extensions",
+    "price": "KSh 5,000",
+    "category": "brows",
+    "duration": null
+  },
+  {
+    "id": "brows-mega-volume",
+    "name": "Mega volume lash extensions",
+    "price": "KSh 6,000",
     "category": "brows",
     "duration": null
   },
   {
     "id": "brows-26",
-    "name": "Lash refill",
-    "price": "From KSh 2,000",
+    "name": "Classic lash refill",
+    "price": "KSh 2,000",
+    "category": "brows",
+    "duration": null
+  },
+  {
+    "id": "brows-hybrid-refill",
+    "name": "Hybrid lash refill",
+    "price": "KSh 3,000",
+    "category": "brows",
+    "duration": null
+  },
+  {
+    "id": "brows-volume-refill",
+    "name": "Volume lash refill",
+    "price": "KSh 4,000",
+    "category": "brows",
+    "duration": null
+  },
+  {
+    "id": "brows-wispy-refill",
+    "name": "Wispy lash refill",
+    "price": "KSh 700",
+    "category": "brows",
+    "duration": null
+  },
+  {
+    "id": "brows-mega-volume-refill",
+    "name": "Mega volume lash refill",
+    "price": "KSh 5,000",
+    "category": "brows",
+    "duration": null
+  },
+  {
+    "id": "brows-threading",
+    "name": "Brow threading",
+    "price": "KSh 500",
     "category": "brows",
     "duration": null
   },
   {
     "id": "brows-27",
     "name": "Lash removal",
-    "price": "KSh 700",
+    "price": "KSh 300",
     "category": "brows",
     "duration": null
   },
   {
     "id": "brows-28",
     "name": "Microblading",
-    "price": "KSh 15,000",
+    "price": "KSh 10,000",
     "category": "brows",
     "duration": null
   },
@@ -373,7 +457,7 @@
   {
     "id": "waxing-41",
     "name": "Full body waxing",
-    "price": "From KSh 8,000",
+    "price": "From KSh 10,000",
     "category": "waxing",
     "duration": null
   }
