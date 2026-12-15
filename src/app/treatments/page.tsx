@@ -19,7 +19,6 @@ export default async function TreatmentsPage() {
     <p className="menuHeroDescription">Explore our treatments and prices, then choose a little time for yourself. Our team is here to help you plan your visit.</p>
     <div className="menuHeroActions">
      <a className="menuPrimary" href="#treatment-menu">Explore the menu <span aria-hidden="true">↓</span></a>
-     <a className="menuDownload" href="/downloads/ginamu-price-list.pdf" download="Ginamu-Price-List.pdf">Download price list <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5" /></svg><span className="menuFileType">PDF</span></a>
     </div>
    </div>
    <div className="menuHeroVisual"><Image src="/images/brow-detail.webp" alt="Close-up beauty portrait with defined brows" fill priority sizes="(max-width: 760px) 100vw, 38vw" /><div className="menuImageCaption"><span>Ginamu Aesthetics</span><span>Westlands, Nairobi</span></div></div>
