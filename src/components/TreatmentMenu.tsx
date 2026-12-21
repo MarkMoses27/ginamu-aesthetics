@@ -72,11 +72,12 @@ export default function TreatmentMenu({ treatments }: { treatments: Treatment[] 
                 <h4>{item.name}</h4>
                 <p className="priceServiceAmount">{item.price}</p>
                 {item.duration && <span className="priceDuration">{item.duration}</span>}
+                {item.description && <p style={{ margin: "8px 0 0", fontSize: 13, lineHeight: 1.55, color: "var(--ash)" }}>{item.description}</p>}
               </div>
               <a className="priceServiceBook" href={book(`${item.name}${item.duration ? ` (${item.duration})` : ""}`)} target="_blank" rel="noopener noreferrer" aria-label={`${item.name === "Skin care products" ? "Ask about" : item.name === "Skin tag removal" ? "Arrange an assessment for" : "Enquire about"} ${item.name}${item.duration ? ` ${item.duration}` : ""} on WhatsApp`}><span aria-hidden="true">↗</span></a>
             </article>)}
           </div>
-          <p className="priceCategoryFootnote">{group.id === "skin" ? "The final price for skin tag removal is confirmed after assessment. Ask us about available skin care products." : group.id === "body" ? "Sauna and steam bath are priced per hour. Confirm your preferred session when booking." : "Prices marked ‘From’ depend on your chosen service. Confirm your final quote when booking."}</p>
+          <p className="priceCategoryFootnote">{group.id === "skin" ? "The final price for skin tag removal is confirmed after assessment. Ask us about available skin care products." : group.id === "body" ? "Sauna and steam bath are priced per hour. Package prices marked “Enquire” and appointment details are confirmed when booking." : "Prices marked ‘From’ depend on your chosen service. Confirm your final quote when booking."}</p>
         </div>
       </section>)}
     </div>
