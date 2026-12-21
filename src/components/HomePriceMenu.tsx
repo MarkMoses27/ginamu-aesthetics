@@ -3,11 +3,13 @@
 import { useMemo, useState } from "react";
 import type { Treatment } from "@/lib/treatment-content";
 
+const isPackage = (item: Treatment) => item.id.startsWith("package-");
 const steamIds = new Set(["body-7", "body-8", "body-9", "body-10"]);
 const featured = ["body-swedish", "skin-express", "body-7", "body-9", "nails-16", "brows-28"];
 
 const groups = [
   { id: "featured", title: "Popular choices", short: "Featured" },
+  { id: "packages", title: "Spa & wellness packages", short: "Packages" },
   { id: "body-massage", title: "Massage & body", short: "Massage" },
   { id: "body-ritual", title: "Steam, sauna & Moroccan", short: "Spa rituals" },
   { id: "skin", title: "Facials & skin", short: "Facials" },
@@ -20,14 +22,15 @@ type GroupId = (typeof groups)[number]["id"];
 
 function belongsToGroup(item: Treatment, group: GroupId): boolean {
   if (group === "featured") return featured.includes(item.id);
-  if (group === "body-massage") return item.category === "body" && !steamIds.has(item.id);
+  if (group === "packages") return isPackage(item);
+  if (group === "body-massage") return item.category === "body" && !steamIds.has(item.id) && !isPackage(item);
   if (group === "body-ritual") return item.category === "body" && steamIds.has(item.id);
   return item.category === group;
 }
 
 function bookingLink(item: Treatment): string {
   const description = `${item.name}${item.duration ? ` (${item.duration})` : ""}`;
-  const message = `Hi Ginamu Aesthetics, I'd like to enquire about ${description} at ${item.price}. Please confirm availability.`;
+  const message = `Hi Ginamu Aesthetics, I'd like to enquire about ${description} ${item.price === "Enquire" ? "— please confirm the price" : `at ${item.price}`}. Please confirm availability.`;
   return `https://wa.me/254741174816?text=${encodeURIComponent(message)}`;
 }
 
@@ -39,7 +42,7 @@ export default function HomePriceMenu({ treatments }: { treatments: Treatment[] 
   const matching = useMemo(() => {
     if (normalizedSearch) {
       return treatments.filter((item) =>
-        `${item.name} ${item.category} ${item.duration ?? ""}`.toLocaleLowerCase().includes(normalizedSearch)
+        `${item.name} ${item.category} ${item.duration ?? ""} ${item.description ?? ""} ${isPackage(item) ? "spa wellness packages" : ""}`.toLocaleLowerCase().includes(normalizedSearch)
       );
     }
     if (selected === "featured") {
@@ -106,6 +109,7 @@ export default function HomePriceMenu({ treatments }: { treatments: Treatment[] 
               <div className="homePriceRowMain">
                 <h4>{item.name}</h4>
                 {item.duration && <span>{item.duration}</span>}
+                {item.description && <p style={{width: "100%", margin: 0, fontSize: 13, lineHeight: 1.55, color: "var(--ash)"}}>{item.description}</p>}
               </div>
               <span className="homePriceAmount">{item.price}</span>
               <a href={bookingLink(item)} target="_blank" rel="noopener noreferrer" aria-label={`Enquire about ${item.name} on WhatsApp`}>
@@ -116,7 +120,7 @@ export default function HomePriceMenu({ treatments }: { treatments: Treatment[] 
         </div>
 
         <div className="homePriceFooter">
-          <div><span>Transparent pricing</span><p>Prices marked “From” are confirmed after assessment. Booking is subject to availability.</p></div>
+          <div><span>Transparent pricing</span><p>Prices marked “From” or “Enquire” are confirmed before booking. Booking is subject to availability.</p></div>
           <a href="/treatments">Full treatments & prices <span aria-hidden="true">↗</span></a>
         </div>
       </div>
