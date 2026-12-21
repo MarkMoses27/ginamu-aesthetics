@@ -6,6 +6,7 @@ export type Treatment = {
   price: string;
   category: "skin" | "body" | "brows" | "nails" | "waxing";
   duration: string | null;
+  description?: string;
 };
 
 type CmsTreatment = Partial<Treatment> & { active?: boolean };
@@ -25,7 +26,7 @@ export async function getTreatments(): Promise<Treatment[]> {
     return fallback;
   }
 
-  const query = '*[_type == "ginamuTreatment"]{ "id": slug.current, name, price, category, duration, active }';
+  const query = '*[_type == "ginamuTreatment"]{ "id": slug.current, name, price, category, duration, description, active }';
   const url = `https://${projectId}.api.sanity.io/v2025-02-19/data/query/${dataset}?query=${encodeURIComponent(query)}`;
 
   try {
@@ -49,11 +50,13 @@ export async function getTreatments(): Promise<Treatment[]> {
         typeof entry.category !== "string" || !categories.has(entry.category)
       ) continue;
 
+      const previous = merged.get(entry.id);
       merged.set(entry.id, {
         id: entry.id,
         name: entry.name.trim(),
         price: entry.price.trim(),
         category: entry.category,
+        description: typeof entry.description === "string" && entry.description.trim() ? entry.description.trim() : previous?.description,
         duration: typeof entry.duration === "string" && entry.duration.trim()
           ? entry.duration.trim()
           : null,
