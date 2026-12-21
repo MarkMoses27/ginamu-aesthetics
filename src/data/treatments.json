@@ -460,5 +460,133 @@
     "price": "From KSh 10,000",
     "category": "waxing",
     "duration": null
+  },
+  {
+    "id": "package-swedish-steam-scrub",
+    "name": "Swedish Massage + Steam Bath + Body Scrub",
+    "price": "KSh 12,500",
+    "category": "body",
+    "duration": "1 hr 30 min",
+    "description": "Gentle massage, warm steam and full-body exfoliation for a relaxing and refreshing experience."
+  },
+  {
+    "id": "package-deep-steam-scrub",
+    "name": "Deep Tissue Massage + Steam Bath + Body Scrub",
+    "price": "KSh 13,500",
+    "category": "body",
+    "duration": "1 hr 30 min",
+    "description": "Firm massage focused on areas of tension, combined with steam and exfoliation."
+  },
+  {
+    "id": "package-deep-scrub",
+    "name": "Deep Tissue Massage + Body Scrub",
+    "price": "KSh 9,000",
+    "category": "body",
+    "duration": "1 hr 45 min",
+    "description": "Targeted, firm-pressure massage paired with a body scrub for smoother-feeling skin."
+  },
+  {
+    "id": "package-swedish-scrub",
+    "name": "Swedish Massage + Body Scrub",
+    "price": "KSh 8,000",
+    "category": "body",
+    "duration": "1 hr 45 min",
+    "description": "Soothing massage with gentle, flowing strokes, combined with full-body exfoliation."
+  },
+  {
+    "id": "package-moroccan-massage",
+    "name": "Moroccan Bath + Massage",
+    "price": "KSh 10,000",
+    "category": "body",
+    "duration": "2 hrs 30 min",
+    "description": "Traditional Moroccan bathing and exfoliation paired with a relaxing massage."
+  },
+  {
+    "id": "package-moroccan-massage-facial",
+    "name": "Moroccan Bath + Massage + Facial",
+    "price": "KSh 14,000",
+    "category": "body",
+    "duration": "3 hrs",
+    "description": "Moroccan bathing and body exfoliation, massage and a facial for face and body care."
+  },
+  {
+    "id": "package-hot-stone-steam-scrub",
+    "name": "Hot Stone Massage + Steam Bath + Body Scrub",
+    "price": "KSh 15,000",
+    "category": "body",
+    "duration": "2 hrs",
+    "description": "Heated-stone massage combined with warm steam and body exfoliation."
+  },
+  {
+    "id": "package-hot-stone-moroccan",
+    "name": "Hot Stone Massage + Moroccan Bath",
+    "price": "Enquire",
+    "category": "body",
+    "duration": "3 hrs",
+    "description": "Warm-stone massage paired with traditional Moroccan bathing and exfoliation."
+  },
+  {
+    "id": "package-swedish-mani-pedi",
+    "name": "Swedish Massage + Manicure + Pedicure",
+    "price": "KSh 7,000",
+    "category": "body",
+    "duration": "2 hrs",
+    "description": "Relaxing Swedish massage combined with hand, nail and foot care."
+  },
+  {
+    "id": "package-deep-mani-pedi",
+    "name": "Deep Tissue Massage + Manicure + Pedicure",
+    "price": "Enquire",
+    "category": "body",
+    "duration": "2 hrs",
+    "description": "Firm-pressure massage paired with manicure and pedicure treatments."
+  },
+  {
+    "id": "package-moroccan-massage-mani-pedi",
+    "name": "Moroccan Bath + Massage + Manicure + Pedicure",
+    "price": "KSh 12,000",
+    "category": "body",
+    "duration": "3 hrs",
+    "description": "Moroccan bathing and exfoliation, massage, and complete hand and foot care."
+  },
+  {
+    "id": "package-swedish-facial",
+    "name": "Swedish Massage + Facial",
+    "price": "KSh 8,000",
+    "category": "body",
+    "duration": "1 hr 35 min",
+    "description": "Gentle, flowing massage paired with a facial to refresh the skin."
+  },
+  {
+    "id": "package-deep-facial",
+    "name": "Deep Tissue Massage + Facial",
+    "price": "KSh 9,000",
+    "category": "body",
+    "duration": "1 hr 35 min",
+    "description": "Firm massage focused on areas of tension, combined with facial care."
+  },
+  {
+    "id": "package-swedish-brazilian-underarm",
+    "name": "Swedish Massage + Brazilian Waxing + Underarm Waxing",
+    "price": "KSh 7,000",
+    "category": "body",
+    "duration": "1 hr 40 min",
+    "description": "Relaxing Swedish massage with Brazilian and underarm hair removal."
+  },
+  {
+    "id": "package-brazilian-underarm",
+    "name": "Brazilian Waxing + Underarm Waxing",
+    "price": "KSh 3,500",
+    "category": "body",
+    "duration": null,
+    "description": "A combined waxing treatment for the Brazilian area and both underarms."
+  },
+  {
+    "id": "package-queens-paradise",
+    "name": "Queen’s Paradise",
+    "price": "Enquire",
+    "category": "body",
+    "duration": "2 hrs 15 min",
+    "description": "Swedish massage, steam bath, body scrub and facial in one spa experience."
   }
 ]
