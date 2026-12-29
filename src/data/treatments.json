@@ -65,14 +65,14 @@
   {
     "id": "body-hot-stone",
     "name": "Hot stone massage",
-    "price": "KSh 6,000",
+    "price": "KSh 7,000",
     "category": "body",
     "duration": "90 min"
   },
   {
     "id": "body-5",
     "name": "Lymphatic drainage massage",
-    "price": "KSh 5,000",
+    "price": "KSh 6,000",
     "category": "body",
     "duration": "60 min"
   },
@@ -114,7 +114,7 @@
   {
     "id": "body-foot-reflexology",
     "name": "Foot reflexology",
-    "price": "KSh 3,500",
+    "price": "KSh 5,000",
     "category": "body",
     "duration": "45 min"
   },
