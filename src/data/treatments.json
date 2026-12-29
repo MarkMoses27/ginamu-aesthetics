@@ -86,7 +86,7 @@
   {
     "id": "body-6",
     "name": "Lymphatic drainage massage",
-    "price": "KSh 6,500",
+    "price": "KSh 7,500",
     "category": "body",
     "duration": "90 min"
   },
@@ -148,8 +148,8 @@
   },
   {
     "id": "body-9",
-    "name": "Moroccan body scrub",
-    "price": "KSh 4,500",
+    "name": "Moroccan body scrub/wash",
+    "price": "KSh 8,000",
     "category": "body",
     "duration": "45 min"
   },
@@ -506,7 +506,7 @@
   {
     "id": "package-swedish-steam-scrub",
     "name": "Swedish Massage + Steam Bath + Body Scrub",
-    "price": "KSh 12,500",
+    "price": "KSh 8,000",
     "category": "body",
     "duration": "1 hr 30 min",
     "description": "Gentle massage, warm steam and full-body exfoliation for a relaxing and refreshing experience."
@@ -514,7 +514,7 @@
   {
     "id": "package-deep-steam-scrub",
     "name": "Deep Tissue Massage + Steam Bath + Body Scrub",
-    "price": "KSh 13,500",
+    "price": "KSh 9,000",
     "category": "body",
     "duration": "1 hr 30 min",
     "description": "Firm massage focused on areas of tension, combined with steam and exfoliation."
@@ -538,7 +538,7 @@
   {
     "id": "package-moroccan-massage",
     "name": "Moroccan Bath + Massage",
-    "price": "KSh 10,000",
+    "price": "KSh 12,000",
     "category": "body",
     "duration": "2 hrs 30 min",
     "description": "Traditional Moroccan bathing and exfoliation paired with a relaxing massage."
@@ -626,9 +626,9 @@
   {
     "id": "package-queens-paradise",
     "name": "Queen’s Paradise",
-    "price": "Enquire",
+    "price": "KSh 17,000",
     "category": "body",
     "duration": "2 hrs 15 min",
-    "description": "Swedish massage, steam bath, body scrub and facial in one spa experience."
+    "description": "Aromatherapy massage, steam bath, coffee body scrub and facial in one spa experience."
   }
 ]
