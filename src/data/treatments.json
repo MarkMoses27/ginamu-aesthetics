@@ -168,6 +168,41 @@
     "duration": null
   },
   {
+    "id": "skin-peel-lactic-20",
+    "name": "Chemical Peel – Lactic Acid 20%",
+    "price": "KSh 10,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-peel-lactic-30",
+    "name": "Chemical Peel – Lactic Acid 30%",
+    "price": "KSh 12,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-peel-glycolic-20",
+    "name": "Chemical Peel – Glycolic Acid 20%",
+    "price": "KSh 11,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-peel-glycolic-30",
+    "name": "Chemical Peel – Glycolic Acid 30%",
+    "price": "KSh 12,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-peel-tca-12",
+    "name": "Chemical Peel – TCA 12%",
+    "price": "KSh 15,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
     "id": "skin-rf-full-face",
     "name": "RF Microneedling – Full Face",
     "price": "KSh 16,500",
