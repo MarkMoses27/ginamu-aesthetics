@@ -203,6 +203,13 @@
     "duration": null
   },
   {
+    "id": "skin-led-therapy",
+    "name": "LED Light Therapy",
+    "price": "KSh 1,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
     "id": "skin-12",
     "name": "Skin care products",
     "price": "Priced per product",
@@ -408,7 +415,7 @@
   {
     "id": "brows-28",
     "name": "Microblading",
-    "price": "KSh 10,000",
+    "price": "KSh 15,000",
     "category": "brows",
     "duration": null
   },
