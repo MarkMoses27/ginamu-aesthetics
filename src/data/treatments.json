@@ -14,9 +14,9 @@
     "duration": "30 min"
   },
   {
-    "id": "skin-3",
-    "name": "Hydrating facial",
-    "price": "KSh 11,500",
+    "id": "skin-hydrojelly",
+    "name": "Hydrojelly facial",
+    "price": "KSh 7,500",
     "category": "skin",
     "duration": null
   },
@@ -24,6 +24,13 @@
     "id": "skin-brightening",
     "name": "Brightening facial",
     "price": "KSh 8,000",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-3",
+    "name": "Hydrating facial",
+    "price": "KSh 11,500",
     "category": "skin",
     "duration": null
   },
@@ -157,6 +164,41 @@
     "id": "skin-11",
     "name": "Skin tag removal",
     "price": "From KSh 3,000",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-rf-full-face",
+    "name": "RF Microneedling – Full Face",
+    "price": "KSh 16,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-rf-neck",
+    "name": "RF Microneedling – Neck",
+    "price": "KSh 16,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-rf-face-neck",
+    "name": "RF Microneedling – Face + Neck",
+    "price": "KSh 30,500",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-rf-stretch-small",
+    "name": "RF Microneedling – Stretch Marks Small Area",
+    "price": "KSh 14,000",
+    "category": "skin",
+    "duration": null
+  },
+  {
+    "id": "skin-rf-stretch-large",
+    "name": "RF Microneedling – Stretch Marks Large Area",
+    "price": "KSh 21,000",
     "category": "skin",
     "duration": null
   },
